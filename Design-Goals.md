@@ -16,5 +16,12 @@ Application will log entire conversation to file for later reading.
 ######Direct Messaging
 Application will allow clients to send messages to other specific clients using a specific prefix command before the message to be sent.
 ######Text Colour
-Application will allow users to customize their username and message text colour. Individual letter or whole text colour 
+Application will allow users to customize their username and message text colour. Individual letter or whole text colour
+######Kick and Ban clients
+######Message Time Stamps
+######GUI Version
+ 
 ###Other Ideas
+
+######LAN Chat searching
+######Chat over internet (possible security issues)
