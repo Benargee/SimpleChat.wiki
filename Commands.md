@@ -11,6 +11,8 @@ WARNING! Commands are currently case sensitive!
 
 **/disconnect**
 
+**/about** (version, developer, github)
+
 **/exit**
 
 ###Stretch Goals
