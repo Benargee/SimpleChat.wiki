@@ -20,8 +20,13 @@ Application will allow users to customize their username and message text colour
 ######Kick and Ban clients
 ######Message Time Stamps
 ######GUI Version
+
+
  
 ###Other Ideas
 
 ######LAN Chat searching
 ######Chat over internet (possible security issues)
+######Favourite/saved Servers
+######Server history
+######File transfer
