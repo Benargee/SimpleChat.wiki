@@ -5,7 +5,7 @@ Application will be able to act as a server or a client.
 ######Any Time Commands
 Application will have a selection of context sensitive commands prefixed with the "/" character. List of commands will be available at anytime by typing "/help"
 ######Tx and Rx Multitasking
-Application will allow both user input and text output simultaneously. This functionality is not natively supported by library iostream cin
+Application will allow both user input and text output simultaneously. This functionality is not natively supported by library iostream cin (now using PDCurses)
 ######Multi-client Chat
 Application will be able to support more than 1 client. All messages will be sent to all clients
 ###Stretch Goals
