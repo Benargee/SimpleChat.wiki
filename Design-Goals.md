@@ -7,7 +7,7 @@ Application will have a selection of context sensitive commands prefixed with th
 ######Tx and Rx Multitasking
 Application will allow both user input and text output simultaneously. This functionality is not natively supported by library iostream cin (now using PDCurses)
 ######Multi-client Chat
-Application will be able to support more than 1 client. All messages will be sent to all clients
+Application will be able to support more than 1 client. All messages will be sent to all clients through server. Might try peer to peer eventually as a hosting option.
 ###Stretch Goals
 ######Screen Names
 Application will allow clients to customize their screen name. IP address will be shown to server as well.
